@@ -7,7 +7,7 @@
 - [.NET](dotnet/README.md) — среда разработки .NET в Docker Compose.
 - [Docker](docker/README.md) — команды и руководства по установке и удалению Docker.
 - [Git](git/README.md) — создание репозитория и повседневные команды.
-- [Java](java/README.md) — команды для создания проектов Spring Boot.
+- [Java](java/README.md) — локальная среда Java 21 в Docker и команды для проектов Spring Boot.
 - [Linux](linux/README.md) — команды и управление пакетами.
 - [LLM](llm/README.md) — Ollama, DeepSeek Harness, RAG и промпты.
 - [Платформы](platforms/README.md) — инструкции, привязанные к конкретным платформам.
